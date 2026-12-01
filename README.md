@@ -12,11 +12,21 @@ stamps-test/
 │   ├── test_weather.py   # unit test (12 test, tanpa panggil jaringan)
 │   ├── .env.example      # template API key
 │   └── .env              # API key asli - TIDAK di-commit (.gitignore)
+├── run_all.py            # jalankan kedua task sekaligus (untuk screenshot)
 ├── .gitignore
 └── README.md
 ```
 
 Tidak ada dependency eksternal — cukup Python 3 (dites di Python 3.13, Windows).
+
+## Jalankan keduanya sekaligus
+
+```bash
+python run_all.py                 # Task 1 + Task 2
+python run_all.py --with-tests    # plus 23 unit test
+```
+
+Exit code 1 kalau ada langkah yang gagal.
 
 ## Task 1 — Small Program
 
